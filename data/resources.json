@@ -1,0 +1,20 @@
+[
+  {
+    "id": "r01",
+    "locator": "https://lessons.example.invalid/voice",
+    "digest": "sha256:premix",
+    "kind": "远程示范"
+  },
+  {
+    "id": "r02",
+    "locator": "https://publisher.example.invalid/voice",
+    "digest": "sha256:v2",
+    "kind": "替代示范"
+  },
+  {
+    "id": "r03",
+    "locator": "https://publisher.example.invalid/rhythm",
+    "digest": "sha256:beat",
+    "kind": "节拍示范"
+  }
+]

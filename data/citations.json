@@ -1,0 +1,44 @@
+[
+  {
+    "id": "u01",
+    "book": "b01",
+    "resource": "r01",
+    "school": "*",
+    "evidence": "编辑复听记录A"
+  },
+  {
+    "id": "u02",
+    "book": "b02",
+    "resource": "r01",
+    "school": "*",
+    "evidence": "页码核对B"
+  },
+  {
+    "id": "u03",
+    "book": "b03",
+    "resource": "r01",
+    "school": "*",
+    "evidence": "编辑复听记录C"
+  },
+  {
+    "id": "u04",
+    "book": "b01",
+    "resource": "r02",
+    "school": "s01",
+    "evidence": "替代样音试听记录"
+  },
+  {
+    "id": "u05",
+    "book": "b02",
+    "resource": "r02",
+    "school": "s01",
+    "evidence": "翻印版替代试听记录"
+  },
+  {
+    "id": "u06",
+    "book": "b03",
+    "resource": "r03",
+    "school": "*",
+    "evidence": "备用节拍校对记录"
+  }
+]

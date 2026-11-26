@@ -1,0 +1,17 @@
+{
+  "route": "/packages",
+  "actions": {
+    "stage": [
+      "school",
+      "use_id",
+      "package_digest",
+      "lease_until"
+    ],
+    "retire": [
+      "school",
+      "use_id",
+      "package_digest",
+      "stage_operation_id"
+    ]
+  }
+}

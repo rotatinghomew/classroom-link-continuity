@@ -1,0 +1,8 @@
+{
+  "operation_id": "sample-001",
+  "action": "stage",
+  "school": "s01",
+  "use_id": "u01",
+  "package_digest": "sha256:premix",
+  "lease_until": "2026-12-07T08:45:00+08:00"
+}

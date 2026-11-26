@@ -1,0 +1,67 @@
+{
+  "documents": {
+    "books": [
+      "id",
+      "isbn",
+      "edition",
+      "run",
+      "code",
+      "page",
+      "purpose"
+    ],
+    "resources": [
+      "id",
+      "locator",
+      "digest",
+      "kind"
+    ],
+    "citations": [
+      "id",
+      "book",
+      "resource",
+      "school",
+      "evidence"
+    ],
+    "schools": [
+      "id",
+      "mode",
+      "tz",
+      "max_minutes"
+    ],
+    "lessons": [
+      "id",
+      "school",
+      "book",
+      "start",
+      "end"
+    ]
+  },
+  "references": [
+    [
+      "citations",
+      "book",
+      "books"
+    ],
+    [
+      "citations",
+      "resource",
+      "resources"
+    ],
+    [
+      "citations",
+      "school",
+      "schools"
+    ],
+    [
+      "lessons",
+      "school",
+      "schools"
+    ],
+    [
+      "lessons",
+      "book",
+      "books"
+    ]
+  ],
+  "scoped_ids": {}
+}

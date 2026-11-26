@@ -1,0 +1,20 @@
+[
+  {
+    "id": "s01",
+    "mode": "gateway",
+    "tz": "Asia/Shanghai",
+    "max_minutes": 90
+  },
+  {
+    "id": "s02",
+    "mode": "online",
+    "tz": "Asia/Shanghai",
+    "max_minutes": 0
+  },
+  {
+    "id": "s03",
+    "mode": "gateway",
+    "tz": "Asia/Shanghai",
+    "max_minutes": 45
+  }
+]
