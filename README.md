@@ -23,3 +23,18 @@ python3 partner/server.py --port 8087
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## 资源服务
+
+本仓库还提供一个教材配套资源后端：编辑提交书版/印刷码、资源版本、校点、课时与
+送审用途，审核员对具体用途发布或停用，服务据此维护在线入口与教室网关的交付/
+撤回，并允许按印刷码查询当前公开结果、审核与依据、各校点交付进展。
+
+```bash
+python3 partner/server.py --port 8087                                  # 演练伙伴
+python3 -m app.seed --db var/demo.sqlite3                              # 装载 data/
+python3 -m app.http --port 8080 --db var/demo.sqlite3 \
+    --partner http://127.0.0.1:8087/packages                           # 资源服务
+```
+
+接口、状态语义与取舍见 [docs/service.md](docs/service.md)。
